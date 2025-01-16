@@ -1,4 +1,4 @@
-# Development Environment
+# 2. Development Environment
 
 The HCCC QR Code Generator project uses Docker to create a consistent and isolated development environment. This means you won't have to worry about manually installing and configuring dependencies on your local machine. Everything runs inside Docker containers.
 
