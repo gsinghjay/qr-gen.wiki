@@ -1,12 +1,10 @@
-# HCCC QR Code Generator - Wiki
+# 1. Project Overview
 
-## 1. Project Overview
-
-### Purpose
+## Purpose
 
 The HCCC QR Code Generator is a full-stack web application designed to create and manage both static and dynamic QR codes. The primary purpose of this project is to provide a robust, scalable, and user-friendly service for generating QR codes that can be used in a variety of applications, such as marketing campaigns, event management, and information sharing.
 
-### Goals
+## Goals
 
 1. **User Authentication:** Implement a secure and reliable user authentication system using JWT (JSON Web Tokens) to manage user access and permissions.
     
