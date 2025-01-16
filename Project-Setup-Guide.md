@@ -172,7 +172,7 @@ The project follows a simplified Gitflow branching model:
 *   **main:** The main branch represents the production-ready code. This branch should always be stable and deployable.
 *   **Feature Branches:** For new features or bug fixes, create a new branch from `main` using the format `feature/feature-name` or `fix/bug-fix-name`.
 
-#### Making Changes
+## Making Changes
 
 1. **Create a Feature Branch:**
 
@@ -297,7 +297,7 @@ docs(api): update authentication endpoints documentation
 
     Once your pull request is approved, it can be merged into the `main` branch.
 
-#### Keeping Your Branch Up-to-Date
+## Keeping Your Branch Up-to-Date
 
 While working on your feature branch, it's important to keep it up-to-date with the `main` branch to avoid merge conflicts:
 
