@@ -1,8 +1,8 @@
-### Development Environment
+# Development Environment
 
 The HCCC QR Code Generator project uses Docker to create a consistent and isolated development environment. This means you won't have to worry about manually installing and configuring dependencies on your local machine. Everything runs inside Docker containers.
 
-#### Prerequisites
+## Prerequisites
 
 Before you start, make sure you have the following installed on your system:
 
@@ -11,7 +11,7 @@ Before you start, make sure you have the following installed on your system:
 
 You can verify your installation by running `docker --version` and `docker-compose --version` in your terminal.
 
-#### Setting Up the Environment
+## Setting Up the Environment
 
 1. **Clone the Repository:**
 
@@ -161,11 +161,11 @@ flask-migrate = "^4.0.5"
 ```
 
 
-### Code Repository
+# Code Repository
 
 The project's codebase is hosted on GitHub, using Git for version control. Here's a breakdown of the repository structure and how to work with it:
 
-#### Branching Strategy
+## Branching Strategy
 
 The project follows a simplified Gitflow branching model:
 
